@@ -48,12 +48,15 @@ Nesta versão nós começaremos a fornecer ferramentas que permitirão o ensino 
 ### Versão 3
 
 Nesta versão, ainda indo de encontro ao objetivo que é criar uma plataforma onde é fácil ensinar e aprender sobre Tecnologia da Informação, nós permitiremos que a comunidade envie cursos!
-Nós iremos introduzir um sistema de assinatura com plano grátis e pago, onde 100% dos lucros serão destinados aos criadores de conteúdo. As pessoas que enviarem cursos poderão escolher quais aulas serão acessíveis para usuários do plano grátis. O plano pago cobrará um valor mensal (sugestão: de 10 a 20 reais mensais) e dará acesso a 100% do que a plataforma tem a oferecer. Não haverá mais de um plano pago, mas os usuários poderão comprar "DevCoins", que será uma moeda virtual que permitirá que a pessoa patrocine sua criadora de conteúdo favorita em Posts e Cursos. Ao dar um DevCoin em um Post/Curso, a autora do conteúdo receberá R$1.00. Os DevCoins depositados nos conteúdos também serão usados no algoritmo de popularidade. 
+Nós iremos introduzir um sistema de assinatura com plano grátis e pago, onde 100% dos lucros serão destinados aos criadores de conteúdo. As pessoas que enviarem cursos poderão escolher quais aulas serão acessíveis para usuários do plano grátis. O plano pago cobrará um valor mensal (sugestão: de 10 a 20 reais mensais) e dará acesso a 100% do que a plataforma tem a oferecer. Criaremos um plano social, que dará um ano grátis para quem não tiver condições de pagar pelo valor do plano pago. A liberação de planos sociais será baseada em uma % dos planos pagos.
+
+
+Não haverá mais de um plano pago, mas os usuários poderão comprar "DevCoins", que será uma moeda virtual que permitirá que a pessoa patrocine sua criadora de conteúdo favorita em Posts e Cursos. Ao dar um DevCoin em um Post/Curso, a autora do conteúdo receberá R$1.00. Os DevCoins depositados nos conteúdos também serão usados no algoritmo de popularidade. 
 
 **Principais Etapas da Versão 3:**
 
 * Introdução de perfis corporativos.
-* Criação de novas permissões (plano pago, plano gratuito).
+* Criação de novas permissões (plano pago, plano gratuito e plano social).
 * Desenvolver toda a parte de pagamento / cobrança e marketplace (repasse de dinheiro para criadores de conteúdo).
 * Configuração de Upload de Vídeos / Integração com Vimeo.
 * Sistema de criação de cursos / módulos e aulas.
