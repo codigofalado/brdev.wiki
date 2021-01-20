@@ -15,7 +15,7 @@ A primeira versão do br.dev será uma espécie de [Linktree](https://linktr.ee/
 * Modelagem de Dados e Criação das Tabelas.
 * Banco de Dados: Seed e Migrations.
 * Configurar sistema de variáveis de ambiente.
-* Configuração de servidor de produção e de testes.
+* Configuração de servidor de produção.
 * Configurar deployment (tentar fazer automático).
 * Criar sistema de cadastro de usuários com autenticação.
 * Possibilitar autenticação através de OAuth (Twitter / Github / Google?).
