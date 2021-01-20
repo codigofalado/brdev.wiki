@@ -6,6 +6,8 @@ BR.DEV será uma **rede social** para Devs e Divas, onde será fácil ensinar e 
 
 ### Versão 1 (MVP)
 
+![Mind Map do MVP](https://raw.githubusercontent.com/codigofalado/brdev/main/mvp.png)
+
 A primeira versão do br.dev será uma espécie de [Linktree](https://linktr.ee/) Brasileiro para Devs: Você vai poder se cadastrar, escolher um nome de usuário, preencher um perfil com dados básicos e linkar suas redes sociais no seu perfil, que terá como endereço br.dev/SeuUsername.
 
 **Principais Etapas da Versão 1:**
