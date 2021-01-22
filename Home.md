@@ -78,6 +78,7 @@ Outros recursos que estudaremos a viabilidade:
 
 * Facilitar o compartilhamento de artigos, para fazer um "Hub" estilo Hacker News onde as pessoas podem se manter atualizadas sobre tecnologia.
 * Newsletters
+* Oferecer o e-mail username@br.dev como redirecionamento para o e-mail pessoal do usuário.
 * Sistema de Perguntas e Respostas estilo StackOverflow.
 * Explorar a criação de CodeTips: Dicas rápidas de código (compartilháveis/exportáveis) inspiradas na grande [Samantha Ming](https://www.instagram.com/samanthaming/?hl=en). A pessoa poderia fazer um código com "anotações" de cada trecho e a gente geraria um vídeo foda com a dica.
 * Testar uso de Stories com CodeTips.
