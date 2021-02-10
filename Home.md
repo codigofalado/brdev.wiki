@@ -77,6 +77,7 @@ Não haverá mais de um plano pago, mas os usuários poderão comprar "DevCoins"
 
 Outros recursos que estudaremos a viabilidade:
 
+* Integrar com a Twitch para dar visibilidade a Live Coders.
 * Criador de portfólio.
 * Job board. Painel para empresas poderem cadastrar vagas e contatarem quem quiser ser contatado.
 * Facilitar o compartilhamento de artigos, para fazer um "Hub" estilo Hacker News onde as pessoas podem se manter atualizadas sobre tecnologia.
