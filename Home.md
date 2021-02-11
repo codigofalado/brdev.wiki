@@ -47,6 +47,8 @@ Nesta versão nós começaremos a fornecer ferramentas que permitirão o ensino 
 * Adicionar um anti-spam básico para comentários.
 * Possibilitar denunciar post ou usuário.
 * Guardar views de posts (para o dono do post e para ser usado no algoritmo de popularidade).
+* Criar sistema de notificações.
+* Possibilitar mencionar users nos comentários e posts.
 * Implementar 2FA
 
 ### Versão 3
